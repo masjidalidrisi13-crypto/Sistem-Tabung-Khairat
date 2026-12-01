@@ -77,6 +77,13 @@ body {
   transform: translateY(-1px);
   box-shadow: 0 6px 14px rgba(5, 10, 24, 0.45);
 }
+.btn-custom.btn-add-death {
+  background-color: #b8860b;
+  border-color: #8f6800;
+}
+.btn-custom.btn-add-death:hover {
+  background-color: #9c7000;
+}
 .btn-custom:active {
   transform: translateY(1px);
 }
@@ -218,7 +225,7 @@ body {
     <section id="page-utama" class="page-content space-y-6">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <h3 class="text-lg font-bold text-gray-800 flex items-center gap-2"><i class="fa-solid fa-chart-line text-brand"></i> Analisa Rekod Kematian</h3>
-        <button onclick="openFormModal()" class="btn-custom w-full sm:w-1/2 md:w-auto text-xs py-2 px-4 shadow-sm"><i class="fa-solid fa-plus"></i> Tambah Kematian</button>
+        <button onclick="openFormModal()" class="btn-custom btn-add-death w-full sm:w-1/2 md:w-auto text-xs py-2 px-4 shadow-sm"><i class="fa-solid fa-plus"></i> Tambah Kematian</button>
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
         <div class="bg-white p-5 rounded-2xl shadow-sm border-l-4 border-brand">
@@ -243,7 +250,7 @@ body {
     <section id="page-senarai" class="page-content space-y-6 hidden">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <h3 class="text-xl font-bold text-gray-800 flex items-center gap-2"><i class="fa-solid fa-book text-brand"></i> Senarai Rekod Kematian</h3>
-        <button onclick="openFormModal()" class="btn-custom w-full sm:w-1/2 md:w-auto text-xs py-2 px-4 shadow-sm"><i class="fa-solid fa-plus"></i> Tambah Kematian</button>
+        <button onclick="openFormModal()" class="btn-custom btn-add-death w-full sm:w-1/2 md:w-auto text-xs py-2 px-4 shadow-sm"><i class="fa-solid fa-plus"></i> Tambah Kematian</button>
       </div>
       <!-- WhatsApp Notification Buttons & Latest Record Card -->
       <div class="bg-white rounded-2xl p-5 shadow-sm border border-blue-100 space-y-4">
@@ -420,9 +427,9 @@ body {
 <div id="notif-modal" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden no-print">
   <div class="bg-white w-full max-w-md rounded-3xl shadow-2xl overflow-hidden flex flex-col max-h-[85vh]">
     <!-- Header Modal Notifikasi -->
-    <div class="bg-brand text-white px-3 py-4 flex items-center justify-between gap-2">
+    <div class="bg-[#5b0a0a] text-white px-3 py-4 flex items-center justify-between gap-2">
       <h3 class="font-bold text-xs sm:text-sm flex items-center gap-2 whitespace-nowrap">
-        <i class="fa-solid fa-calendar-days"></i> Senarai Kematian Terkini (1 Minggu)
+        <i class="fa-solid fa-bell text-amber-400"></i> Senarai Kematian Terkini (1 Minggu)
       </h3>
       <button onclick="closeNotifModal()" class="text-white/80 hover:text-white shrink-0"><i class="fa-solid fa-xmark text-lg"></i></button>
     </div>
@@ -478,7 +485,7 @@ body {
             <option value="Kg Lubok Puyu">Lubok Puyu</option>
             <option value="Lain-lain">Lain-lain</option>
           </select>
-          <input type="text" id="form-kampung-manual" placeholder="Tulis nama kampung..." class="w-full p-2.5 text-sm bg-amber-50 border rounded-xl focus:ring-2 focus:ring-brand mt-2 hidden">
+          <input type="text" id="form-kampung-manual" placeholder="Tulis nama kampung..." class="w-full p-2.5 text-sm bg-rose-50 border rounded-xl focus:ring-2 focus:ring-brand mt-2 hidden">
         </div>
         <div>
           <label class="block font-bold text-gray-700 mb-1">Tarikh Kematian <span class="text-red-500">*</span></label>
@@ -513,7 +520,7 @@ body {
             <option value="Masjid lbk Kawah luar (hijau)">Masjid lbk Kawah luar (hijau)</option>
             <option value="Lain-lain">Lain-lain</option>
           </select>
-          <input type="text" id="form-lokasi-solat-manual" placeholder="Tulis lokasi solat jenazah..." class="w-full p-2.5 text-sm bg-amber-50 border rounded-xl focus:ring-2 focus:ring-brand mt-2 hidden">
+          <input type="text" id="form-lokasi-solat-manual" placeholder="Tulis lokasi solat jenazah..." class="w-full p-2.5 text-sm bg-rose-50 border rounded-xl focus:ring-2 focus:ring-brand mt-2 hidden">
         </div>
         <div>
           <label class="block font-bold text-gray-700 mb-1">Tempat Perkuburan <span class="text-red-500">*</span></label>
@@ -524,7 +531,7 @@ body {
             <option value="Tanah Perkuburan Islam Siram">Tanah Perkuburan Islam Siram</option>
             <option value="Lain-lain">Lain-lain</option>
           </select>
-          <input type="text" id="form-tempat-manual" placeholder="Tulis nama tempat perkuburan..." class="w-full p-2.5 text-sm bg-amber-50 border rounded-xl focus:ring-2 focus:ring-brand mt-2 hidden">
+          <input type="text" id="form-tempat-manual" placeholder="Tulis nama tempat perkuburan..." class="w-full p-2.5 text-sm bg-rose-50 border rounded-xl focus:ring-2 focus:ring-brand mt-2 hidden">
         </div>
       </div>
       <div class="pt-4 border-t flex justify-end gap-2">
