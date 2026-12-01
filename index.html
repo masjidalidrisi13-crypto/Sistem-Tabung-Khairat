@@ -480,7 +480,7 @@ body {
             <option value="Kg Lumpur" data-legacy="Lumpur">Kg Lumpur</option>
             <option value="Kg Mengkirim" data-legacy="Mengkirim">Kg Mengkirim</option>
             <option value="Kg Lbk Kawah Luar" data-legacy="Lbk Kawah Luar">Kg Lbk Kawah Luar</option>
-            <option value="KgLbk Kawah Hilir" data-legacy="Lbk Kawah Hilir">KgLbk Kawah Hilir</option>
+            <option value="Kg Lubok Kawah Hilir" data-legacy="Lbk Kawah Hilir" data-legacy-alt="KgLbk Kawah Hilir">Kg Lubok Kawah Hilir</option>
             <option value="Kg Chenerai" data-legacy="Chenerai">Kg Chenerai</option>
             <option value="Kg Lubok Puyu" data-legacy="Lubok Puyu">Kg Lubok Puyu</option>
             <option value="Lain-lain">Lain-lain</option>
@@ -794,7 +794,7 @@ function openFormModal(editRecord = null) {
     const kampungSelect = document.getElementById('form-kampung');
     const matchingKampungOption = Array.from(kampungSelect.options).find(option =>
       option.value && option.value !== 'Lain-lain' &&
-      (option.value === editRecord.kampung || option.dataset.legacy === editRecord.kampung)
+      (option.value === editRecord.kampung || option.dataset.legacy === editRecord.kampung || option.dataset.legacyAlt === editRecord.kampung)
     );
     if(matchingKampungOption) {
       kampungSelect.value = matchingKampungOption.value;
