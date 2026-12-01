@@ -469,20 +469,20 @@ body {
           <label class="block font-bold text-gray-700 mb-1">Kampung / Alamat <span class="text-red-500">*</span></label>
           <select id="form-kampung" onchange="toggleManualInput('kampung')" required class="w-full p-2.5 text-sm border rounded-xl focus:ring-2 focus:ring-brand">
             <option value="">-- Pilih Kampung --</option>
-            <option value="Kg Lubok Kawah Dalam">Lubok Kawah Dalam</option>
-            <option value="Kg Bgl Setol Surau">Surau</option>
-            <option value="Kg Bgl Setol Pondok">Pondok</option>
-            <option value="Kg Berek 12">Berek 12</option>
-            <option value="Kg Bgl Kuin">Bgl Kuin</option>
-            <option value="Kg Alor Lenggak">Alor Lenggak</option>
-            <option value="Kg Pak Jak">Pak Jak</option>
-            <option value="Kg Machang Bubuk">Machang Bubuk</option>
-            <option value="Kg Lumpur">Lumpur</option>
-            <option value="Kg Mengkirim">Mengkirim</option>
-            <option value="Kg Lbk Kawah Luar">Lbk Kawah Luar</option>
-            <option value="KgLbk Kawah Hilir">Lbk Kawah Hilir</option>
-            <option value="Kg Chenerai">Chenerai</option>
-            <option value="Kg Lubok Puyu">Lubok Puyu</option>
+            <option value="Kg Lubok Kawah Dalam" data-legacy="Lubok Kawah Dalam">Kg Lubok Kawah Dalam</option>
+            <option value="Kg Bgl Setol Surau" data-legacy="Surau">Kg Bgl Setol Surau</option>
+            <option value="Kg Bgl Setol Pondok" data-legacy="Pondok">Kg Bgl Setol Pondok</option>
+            <option value="Kg Berek 12" data-legacy="Berek 12">Kg Berek 12</option>
+            <option value="Kg Bgl Kuin" data-legacy="Bgl Kuin">Kg Bgl Kuin</option>
+            <option value="Kg Alor Lenggak" data-legacy="Alor Lenggak">Kg Alor Lenggak</option>
+            <option value="Kg Pak Jak" data-legacy="Pak Jak">Kg Pak Jak</option>
+            <option value="Kg Machang Bubuk" data-legacy="Machang Bubuk">Kg Machang Bubuk</option>
+            <option value="Kg Lumpur" data-legacy="Lumpur">Kg Lumpur</option>
+            <option value="Kg Mengkirim" data-legacy="Mengkirim">Kg Mengkirim</option>
+            <option value="Kg Lbk Kawah Luar" data-legacy="Lbk Kawah Luar">Kg Lbk Kawah Luar</option>
+            <option value="KgLbk Kawah Hilir" data-legacy="Lbk Kawah Hilir">KgLbk Kawah Hilir</option>
+            <option value="Kg Chenerai" data-legacy="Chenerai">Kg Chenerai</option>
+            <option value="Kg Lubok Puyu" data-legacy="Lubok Puyu">Kg Lubok Puyu</option>
             <option value="Lain-lain">Lain-lain</option>
           </select>
           <input type="text" id="form-kampung-manual" placeholder="Tulis nama kampung..." class="w-full p-2.5 text-sm bg-rose-50 border rounded-xl focus:ring-2 focus:ring-brand mt-2 hidden">
@@ -794,7 +794,7 @@ function openFormModal(editRecord = null) {
     const kampungSelect = document.getElementById('form-kampung');
     const matchingKampungOption = Array.from(kampungSelect.options).find(option =>
       option.value && option.value !== 'Lain-lain' &&
-      (option.value === editRecord.kampung || option.textContent.trim() === editRecord.kampung)
+      (option.value === editRecord.kampung || option.dataset.legacy === editRecord.kampung)
     );
     if(matchingKampungOption) {
       kampungSelect.value = matchingKampungOption.value;
