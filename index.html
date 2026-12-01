@@ -420,9 +420,9 @@ body {
 <div id="notif-modal" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden no-print">
   <div class="bg-white w-full max-w-md rounded-3xl shadow-2xl overflow-hidden flex flex-col max-h-[85vh]">
     <!-- Header Modal Notifikasi -->
-    <div class="bg-[#5b0a0a] text-white px-3 py-4 flex items-center justify-between gap-2">
+    <div class="bg-brand text-white px-3 py-4 flex items-center justify-between gap-2">
       <h3 class="font-bold text-xs sm:text-sm flex items-center gap-2 whitespace-nowrap">
-        <i class="fa-solid fa-bell text-amber-400"></i> Senarai Kematian Terkini (1 Minggu)
+        <i class="fa-solid fa-calendar-days"></i> Senarai Kematian Terkini (1 Minggu)
       </h3>
       <button onclick="closeNotifModal()" class="text-white/80 hover:text-white shrink-0"><i class="fa-solid fa-xmark text-lg"></i></button>
     </div>
@@ -462,23 +462,23 @@ body {
           <label class="block font-bold text-gray-700 mb-1">Kampung / Alamat <span class="text-red-500">*</span></label>
           <select id="form-kampung" onchange="toggleManualInput('kampung')" required class="w-full p-2.5 text-sm border rounded-xl focus:ring-2 focus:ring-brand">
             <option value="">-- Pilih Kampung --</option>
-            <option value="Lubok Kawah Dalam">Lubok Kawah Dalam</option>
-            <option value="Surau">Surau</option>
-            <option value="Pondok">Pondok</option>
-            <option value="Berek 12">Berek 12</option>
-            <option value="Bgl Kuin">Bgl Kuin</option>
-            <option value="Alor Lenggak">Alor Lenggak</option>
-            <option value="Pak Jak">Pak Jak</option>
-            <option value="Machang Bubuk">Machang Bubuk</option>
-            <option value="Lumpur">Lumpur</option>
-            <option value="Mengkirim">Mengkirim</option>
-            <option value="Lbk Kawah Luar">Lbk Kawah Luar</option>
-            <option value="Lbk Kawah Hilir">Lbk Kawah Hilir</option>
-            <option value="Chenerai">Chenerai</option>
-            <option value="Lubok Puyu">Lubok Puyu</option>
+            <option value="Kg Lubok Kawah Dalam">Lubok Kawah Dalam</option>
+            <option value="Kg Bgl Setol Surau">Surau</option>
+            <option value="Kg Bgl Setol Pondok">Pondok</option>
+            <option value="Kg Berek 12">Berek 12</option>
+            <option value="Kg Bgl Kuin">Bgl Kuin</option>
+            <option value="KgAlor Lenggak">Alor Lenggak</option>
+            <option value="Kg Pak Jak">Pak Jak</option>
+            <option value="Kg Machang Bubuk">Machang Bubuk</option>
+            <option value="Kg Lumpur">Lumpur</option>
+            <option value="Kg Mengkirim">Mengkirim</option>
+            <option value="Kg Lbk Kawah Luar">Lbk Kawah Luar</option>
+            <option value="KgLbk Kawah Hilir">Lbk Kawah Hilir</option>
+            <option value="Kg Chenerai">Chenerai</option>
+            <option value="Kg Lubok Puyu">Lubok Puyu</option>
             <option value="Lain-lain">Lain-lain</option>
           </select>
-          <input type="text" id="form-kampung-manual" placeholder="Tulis nama kampung..." class="w-full p-2.5 text-sm border rounded-xl focus:ring-2 focus:ring-brand mt-2 hidden">
+          <input type="text" id="form-kampung-manual" placeholder="Tulis nama kampung..." class="w-full p-2.5 text-sm bg-amber-50 border rounded-xl focus:ring-2 focus:ring-brand mt-2 hidden">
         </div>
         <div>
           <label class="block font-bold text-gray-700 mb-1">Tarikh Kematian <span class="text-red-500">*</span></label>
@@ -513,7 +513,7 @@ body {
             <option value="Masjid lbk Kawah luar (hijau)">Masjid lbk Kawah luar (hijau)</option>
             <option value="Lain-lain">Lain-lain</option>
           </select>
-          <input type="text" id="form-lokasi-solat-manual" placeholder="Tulis lokasi solat jenazah..." class="w-full p-2.5 text-sm border rounded-xl focus:ring-2 focus:ring-brand mt-2 hidden">
+          <input type="text" id="form-lokasi-solat-manual" placeholder="Tulis lokasi solat jenazah..." class="w-full p-2.5 text-sm bg-amber-50 border rounded-xl focus:ring-2 focus:ring-brand mt-2 hidden">
         </div>
         <div>
           <label class="block font-bold text-gray-700 mb-1">Tempat Perkuburan <span class="text-red-500">*</span></label>
@@ -524,7 +524,7 @@ body {
             <option value="Tanah Perkuburan Islam Siram">Tanah Perkuburan Islam Siram</option>
             <option value="Lain-lain">Lain-lain</option>
           </select>
-          <input type="text" id="form-tempat-manual" placeholder="Tulis nama tempat perkuburan..." class="w-full p-2.5 text-sm border rounded-xl focus:ring-2 focus:ring-brand mt-2 hidden">
+          <input type="text" id="form-tempat-manual" placeholder="Tulis nama tempat perkuburan..." class="w-full p-2.5 text-sm bg-amber-50 border rounded-xl focus:ring-2 focus:ring-brand mt-2 hidden">
         </div>
       </div>
       <div class="pt-4 border-t flex justify-end gap-2">
