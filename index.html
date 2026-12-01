@@ -474,7 +474,7 @@ body {
             <option value="Kg Bgl Setol Pondok">Pondok</option>
             <option value="Kg Berek 12">Berek 12</option>
             <option value="Kg Bgl Kuin">Bgl Kuin</option>
-            <option value="KgAlor Lenggak">Alor Lenggak</option>
+            <option value="Kg Alor Lenggak">Alor Lenggak</option>
             <option value="Kg Pak Jak">Pak Jak</option>
             <option value="Kg Machang Bubuk">Machang Bubuk</option>
             <option value="Kg Lumpur">Lumpur</option>
@@ -791,10 +791,15 @@ function openFormModal(editRecord = null) {
     document.getElementById('modal-title').innerHTML = `<i class="fa-solid fa-pen-to-square mr-2"></i>Kemaskini Rekod Kematian`;
     document.getElementById('form-id').value = editRecord.id;
     document.getElementById('form-nama').value = editRecord.nama;
-    if(['Lubok Kawah Dalam','Surau','Pondok','Berek 12','Bgl Kuin','Alor Lenggak','Pak Jak','Machang Bubuk','Lumpur','Mengkirim','Lbk Kawah Luar','Lbk Kawah Hilir','Chenerai','Lubok Puyu'].includes(editRecord.kampung)) {
-      document.getElementById('form-kampung').value = editRecord.kampung;
+    const kampungSelect = document.getElementById('form-kampung');
+    const matchingKampungOption = Array.from(kampungSelect.options).find(option =>
+      option.value && option.value !== 'Lain-lain' &&
+      (option.value === editRecord.kampung || option.textContent.trim() === editRecord.kampung)
+    );
+    if(matchingKampungOption) {
+      kampungSelect.value = matchingKampungOption.value;
     } else {
-      document.getElementById('form-kampung').value = 'Lain-lain';
+      kampungSelect.value = 'Lain-lain';
       document.getElementById('form-kampung-manual').classList.remove('hidden');
       document.getElementById('form-kampung-manual').value = editRecord.kampung;
     }
